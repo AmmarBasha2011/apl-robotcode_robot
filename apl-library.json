@@ -1,20 +1,20 @@
 {
-  "name": "robotcode_robot",
-  "package": "robotcode-robot",
-  "version": "1.0.0",
-  "title": "مكتبة robotcode_robot — مكتبة robotcode للغة APL للغة APL",
-  "description": "مكتبة robotcode للغة APL. كلمات عربية للغة APL تلف حزمة robotcode.",
-  "entry": "robotcode_robot_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "robotcode-robot"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "robotcode_robot"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-robotcode_robot"
+ "name": "robotcode_robot",
+ "package": "robotcode-robot",
+ "version": "1.0.0",
+ "title": "مكتبة robotcode_robot للغة APL",
+ "description": "مكتبة robotcode للغة APL. كلمات عربية للغة APL تلف حزمة robotcode.",
+ "entry": "robotcode_robot_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "robotcode-robot"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "robotcode_robot"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-robotcode_robot"
 }
